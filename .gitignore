@@ -25,3 +25,13 @@ __pycache__/
 .ipynb_checkpoints/
 tci_feature_importance/
 tci_feature_importance/
+
+archive_experiments/
+tci_model_results_gold_tower/
+tci_summoner_ranking_gold_tower_test/
+tci_supervised_gold_tower/
+tci_timeline_gold_tower/
+team_tower_data/
+team_win_final_30m/
+team_win_objectives_30m/
+team_win_tower_types_30m/
