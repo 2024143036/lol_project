@@ -176,11 +176,11 @@ BOTTOM은 ADC+SUPPORT 듀오를 하나의 관측 대상으로 취급했다. 테�
 
 ### 4.4 실행 코드와 산출물
 
-연구에 사용한 주요 스크립트는 `data_process_4lane_cumulative_v2.py`, `extract_team_towers.py`, `prepare_tci_targets_gold_tower.py`, `train_tci_models_gold_tower.py`, `plot_tci_5min.py`, `evaluate_tci_summoners.py`, `final_team_win_30m.py` 등이다. 전체 파이프라인은 순서대로 실행되며, 경기 원본 JSON과 대용량 CSV는 저장소 용량 및 데이터 정책에 따라 별도로 보관할 수 있다.
+연구에 사용한 주요 스크립트는 `data_process_4lane_cumulative_v2.py`, `extract_team_towers.py`, `prepare_tci_targets_gold_tower.py`, `train_tci_models_gold_tower.py`, `plot_tci_5min_final.py`, `evaluate_tci_summoners.py`, `final_team_win_30m.py` 등이다. 전체 파이프라인은 순서대로 실행되며, 경기 원본 JSON과 대용량 CSV는 저장소 용량 및 데이터 정책에 따라 별도로 보관할 수 있다.
 
 ```powershell
 python train_tci_models_gold_tower.py
-python plot_tci_5min.py --data-dir tci_supervised_gold_tower --model-dir tci_model_results_gold_tower --output-dir tci_timeline_gold_tower
+python plot_tci_5min_final.py --data-dir tci_supervised_gold_tower --model-dir tci_model_results_gold_tower --output-dir tci_timeline_gold_tower
 python evaluate_tci_summoners.py --data-dir tci_supervised_gold_tower --model-dir tci_model_results_gold_tower --split test --output-dir tci_summoner_ranking_gold_tower_test
 python final_team_win_30m.py --evaluate-test
 ```
